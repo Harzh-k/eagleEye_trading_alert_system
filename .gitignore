@@ -1,0 +1,22 @@
+# Python artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual Environment
+venv/
+env/
+.env
+
+# Database (Don't push your live data!)
+*.db
+*.sqlite3
+database/trading.db
+
+# IDE settings
+.vscode/
+.idea/
+
+# Logs and Configs
+*.log
+bot_config.json

@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+streamlit
+sqlalchemy
+smartapi-python
+yfinance
+python-dotenv
+requests
+pyotp
+pandas
+urllib3
